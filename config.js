@@ -1,2 +1,4 @@
-// Only the public Apps Script Web app /exec URL belongs here. Never put secrets here.
-window.SSC13_CONFIG = { API_URL: "" };
+
+window.SSC13_CONFIG = {
+  API_URL: "https://script.google.com/macros/s/AKfycbxHBFTpZ0X8LCiovw1Dixsh1NoDBmbG78-G-aTgHLDKC-GOK4TtTxgOvlRjOUPsYDCmqw/exec"
+};
