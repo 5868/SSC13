@@ -1,0 +1,5 @@
+THE 2013 SQUAD — Urban Concrete single-page edition
+
+Alumni photographs, logo and reunion media: original materials supplied by the batch.
+
+Typography: Noto Sans Bengali / Noto Serif Bengali, DM Sans, Space Grotesk — see the corresponding Open Font License files in assets/fonts/. Bengali headings use Noto Serif Bengali, a Unicode serif alternative with traditional Bengali letterforms (not the proprietary legacy Sutonny MJ font).
